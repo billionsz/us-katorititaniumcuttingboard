@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-katorititaniumcuttingboard.onrender.com/sitemap.xml
